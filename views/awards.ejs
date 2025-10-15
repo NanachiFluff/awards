@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Awards</title>
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <h1>Achievements Unlocked!</h1>
+    <div class="awards">
+      <% awards.forEach(a => { %>
+        <div class="award-card">
+          <h3><a href="/awards/<%= a.id %>"><%= a.title %></a></h3>
+        </div>
+      <% }) %>
+    </div>
+  </body>
+</html>

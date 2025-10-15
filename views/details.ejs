@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title><%= award.title %></title>
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <a class="back-btn" href="/awards">← Back</a>
+    <h2><%= award.title %></h2>
+    <p><strong>Date:</strong> <%= award.date %></p>
+    <p><strong>Awarded by:</strong> <%= award.awardedBy %></p>
+
+    <h3>Technologies:</h3>
+    <ul>
+      <% award.technologies.forEach(t => { %>
+        <li><%= t %></li>
+      <% }) %>
+    </ul>
+  </body>
+</html>

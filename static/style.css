@@ -1,0 +1,60 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3 {
+  color: #333;
+}
+
+.container {
+  margin-top: 100px;
+}
+
+.btn {
+  display: inline-block;
+  background: #4CAF50;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.btn:hover {
+  background: #45a049;
+}
+
+.awards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.award-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 180px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.award-card a {
+  text-decoration: none;
+  color: #007BFF;
+}
+
+.award-card a:hover {
+  text-decoration: underline;
+}
+
+.back-btn {
+  display: inline-block;
+  margin: 20px;
+  text-decoration: none;
+  color: #007BFF;
+}
