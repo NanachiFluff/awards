@@ -26,6 +26,13 @@ const awards = [
     date: "03/03/2023",
     awardedBy: "Fred Academy",
     technologies: ["Python", "Flask"]
+  },
+  {
+    id: "CSS",
+    title: "CSS Pro",
+    date: "03/03/2023",
+    awardedBy: "Fred Academy",
+    technologies: ["Tailwind", "CSS"]
   }
 ];
 

@@ -1,60 +1,90 @@
 body {
-  font-family: Arial, sans-serif;
-  background: #f2f2f2;
-  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
   margin: 0;
   padding: 0;
+  color: #333;
+  text-align: center;
 }
 
-h1, h2, h3 {
-  color: #333;
+/* backgrounds for each page */
+.home {
+  background: linear-gradient(to right, #a1c4fd, #c2e9fb);
+}
+
+.awards {
+  background: linear-gradient(to right, #d4fc79, #96e6a1);
+}
+
+.details {
+  background: linear-gradient(to right, #fbc2eb, #a6c1ee);
 }
 
 .container {
-  margin-top: 100px;
+  max-width: 800px;
+  margin: 60px auto;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+  margin-bottom: 15px;
+}
+
+p {
+  margin: 5px 0;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  width: 220px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  background: #f7faff;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #f0f8ff;
+  margin: 5px;
+  padding: 8px;
+  border-radius: 8px;
+  display: inline-block;
 }
 
 .btn {
   display: inline-block;
-  background: #4CAF50;
+  background: #0078d7;
   color: white;
   padding: 10px 20px;
   text-decoration: none;
-  border-radius: 6px;
+  border-radius: 10px;
+  transition: 0.3s;
 }
 
 .btn:hover {
-  background: #45a049;
+  background: #005fa3;
 }
 
-.awards {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 20px;
-  margin-top: 30px;
-}
-
-.award-card {
-  background: white;
-  padding: 20px;
-  border-radius: 8px;
-  width: 180px;
-  box-shadow: 0 0 5px rgba(0,0,0,0.1);
-}
-
-.award-card a {
-  text-decoration: none;
-  color: #007BFF;
-}
-
-.award-card a:hover {
-  text-decoration: underline;
-}
-
-.back-btn {
+.back {
+  margin-top: 20px;
   display: inline-block;
-  margin: 20px;
-  text-decoration: none;
-  color: #007BFF;
 }

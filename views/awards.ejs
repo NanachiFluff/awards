@@ -1,17 +1,24 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>Awards</title>
-    <link rel="stylesheet" href="/style.css">
-  </head>
-  <body>
-    <h1>Achievements Unlocked!</h1>
-    <div class="awards">
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Awards</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="awards">
+  <div class="container">
+    <h1>My Achievements</h1>
+    <div class="cards">
       <% awards.forEach(a => { %>
-        <div class="award-card">
-          <h3><a href="/awards/<%= a.id %>"><%= a.title %></a></h3>
+        <div class="card">
+          <h2><%= a.title %></h2>
+          <p><strong>Date:</strong> <%= a.date %></p>
+          <p><strong>Awarded by:</strong> <%= a.awardedBy %></p>
+          <a href="/awards/<%= a.id %>" class="btn">View Details</a>
         </div>
       <% }) %>
     </div>
-  </body>
+    <a href="/" class="btn back">Back to Home</a>
+  </div>
+</body>
 </html>
